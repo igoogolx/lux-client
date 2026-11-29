@@ -3,7 +3,7 @@ import type { RJSFSchema } from "@rjsf/utils";
 
 export const SOCKS5_SCHEMA: RJSFSchema = {
   type: "object",
-  required: ["server", "port", "password"],
+  required: ["server", "port"],
   properties: {
     name: {
       type: "string",

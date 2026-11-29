@@ -70,7 +70,7 @@ export function EditModal(props: Readonly<EditModalProps>) {
         : TRANSLATION_KEY.NEW_SOCKS5;
       content = (
         <EditSocks5Modal
-          close={close}
+          onClose={close}
           initialValue={initialValue as Socks5}
           isSelected={isSelected}
         />
