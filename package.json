@@ -23,7 +23,7 @@
     "@rjsf/utils": "^6.6.2",
     "@rjsf/validator-ajv8": "^6.6.2",
     "@tailwindcss/postcss": "^4.1.16",
-    "axios": "^1.18.1",
+    "axios": "^1.21.1",
     "classnames": "^2.5.1",
     "dayjs": "^1.11.13",
     "formik": "^2.4.6",
