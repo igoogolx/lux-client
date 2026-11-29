@@ -25,5 +25,34 @@ export const SOCKS5_SCHEMA: RJSFSchema = {
       type: "string",
       title: TRANSLATION_KEY.FORM_PASSWORD,
     },
+    "skip-cert-verify": {
+      type: "boolean",
+      title: TRANSLATION_KEY.SKIP_CERT_VERIFY,
+    },
+    tls: {
+      type: "boolean",
+      title: TRANSLATION_KEY.TLS,
+    },
+    udp: {
+      type: "boolean",
+      title: TRANSLATION_KEY.FORM_UDP,
+    },
+
+    "name-cert-verify": {
+      type: "string",
+      title: TRANSLATION_KEY.NAME_CERT_VERIFY,
+    },
+    fingerprint: {
+      type: "string",
+      title: TRANSLATION_KEY.FORM_FINGERPRINT,
+    },
+    certificate: {
+      type: "string",
+      title: TRANSLATION_KEY.FORM_CERTIFICATE,
+    },
+    "private-key": {
+      type: "string",
+      title: TRANSLATION_KEY.FORM_PRIVATE_KEY,
+    },
   },
 };

@@ -120,6 +120,9 @@ export interface IProxySocks5Config extends IProxyBaseConfig {
   udp?: boolean;
   "skip-cert-verify"?: boolean;
   fingerprint?: string;
+  "name-cert-verify"?: string;
+  certificate?: string;
+  "private-key"?: string;
 }
 // ssh
 export interface IProxySshConfig extends IProxyBaseConfig {
@@ -256,7 +259,8 @@ export interface WireGuardPeerOptions {
   "allowed-ips"?: string[];
 }
 // wireguard
-export interface IProxyWireguardConfig extends IProxyBaseConfig, WireGuardPeerOptions {
+export interface IProxyWireguardConfig
+  extends IProxyBaseConfig, WireGuardPeerOptions {
   name: string;
   type: "wireguard";
   ip?: string;
@@ -400,47 +404,48 @@ export interface IProxySnellConfig extends IProxyBaseConfig {
 }
 
 export interface IProxyAnyTLSConfig extends IProxyBaseConfig {
-  name: string
-  type: 'anytls'
-  server?: string
-  port?: number
-  password?: string
-  alpn?: string[]
-  sni?: string
-  'client-fingerprint'?: ClientFingerprint
-  'skip-cert-verify'?: boolean
-  fingerprint?: string
-  certificate?: string
-  'private-key'?: string
-  'ech-opts'?: {
-    enable?: boolean
-    config?: string
-  }
-  udp?: boolean
-  'idle-session-check-interval'?: number
-  'idle-session-timeout'?: number
-  'min-idle-session'?: number
+  name: string;
+  type: "anytls";
+  server?: string;
+  port?: number;
+  password?: string;
+  alpn?: string[];
+  sni?: string;
+  "client-fingerprint"?: ClientFingerprint;
+  "skip-cert-verify"?: boolean;
+  fingerprint?: string;
+  certificate?: string;
+  "private-key"?: string;
+  "ech-opts"?: {
+    enable?: boolean;
+    config?: string;
+  };
+  udp?: boolean;
+  "idle-session-check-interval"?: number;
+  "idle-session-timeout"?: number;
+  "min-idle-session"?: number;
 }
 
 export interface IProxyConfig
-  extends IProxyBaseConfig,
+  extends
+    IProxyBaseConfig,
     Omit<IProxyDirectConfig, "type">,
-      Omit<IProxyDnsConfig, "type">,
-      Omit<IProxyHttpConfig, "type">,
-      Omit<IProxySocks5Config, "type">,
-      Omit<IProxySshConfig, "type">,
-      Omit<IProxyTrojanConfig, "type">,
-      Omit<IProxyTuicConfig, "type">,
-      Omit<IProxyVlessConfig, "type">,
-      Omit<IProxyVmessConfig, "type">,
-      Omit<IProxyWireguardConfig, "type">,
-      Omit<IProxyHysteriaConfig, "type">,
-      Omit<IProxyHysteria2Config, "type">,
-      Omit<IProxyShadowsocksConfig, "type">,
-      Omit<IProxyshadowsocksRConfig, "type">,
-      Omit<IProxySmuxConfig, "type">,
-      Omit<IProxySnellConfig, "type">,
-      Omit<IProxyAnyTLSConfig, "type"> {
+    Omit<IProxyDnsConfig, "type">,
+    Omit<IProxyHttpConfig, "type">,
+    Omit<IProxySocks5Config, "type">,
+    Omit<IProxySshConfig, "type">,
+    Omit<IProxyTrojanConfig, "type">,
+    Omit<IProxyTuicConfig, "type">,
+    Omit<IProxyVlessConfig, "type">,
+    Omit<IProxyVmessConfig, "type">,
+    Omit<IProxyWireguardConfig, "type">,
+    Omit<IProxyHysteriaConfig, "type">,
+    Omit<IProxyHysteria2Config, "type">,
+    Omit<IProxyShadowsocksConfig, "type">,
+    Omit<IProxyshadowsocksRConfig, "type">,
+    Omit<IProxySmuxConfig, "type">,
+    Omit<IProxySnellConfig, "type">,
+    Omit<IProxyAnyTLSConfig, "type"> {
   type:
     | "ss"
     | "ssr"
@@ -457,7 +462,5 @@ export interface IProxyConfig
     | "socks5"
     | "vmess"
     | "vless"
-    | "anytls"
-  ;
+    | "anytls";
 }
-

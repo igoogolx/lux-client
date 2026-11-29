@@ -32,6 +32,10 @@ const INIT_DATA: Socks5 = {
   port: 1080,
   udp: false,
   tls: false,
+  "skip-cert-verify": false,
+  fingerprint: "",
+  certificate: "",
+  "private-key": "",
 };
 
 export function EditSocks5Modal(props: EditSocks5ModalProps): ReactNode {

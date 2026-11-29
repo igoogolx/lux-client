@@ -246,4 +246,5 @@ export const TRANSLATION_KEY = {
   EDIT_SUBSCRIPTION: "edit_subscription",
   URL: "url",
   INVALID_DNS_FOR_HTTP_PROXY: "invalid_dns_for_http_proxy",
+  NAME_CERT_VERIFY: "name_cert_verify",
 };
